@@ -37,7 +37,7 @@
 ## Сборка
 
 ```bash
-# из корня avr-fota, после клонирования устройства в src/device_projection_clock
+# из корня EspModular-Core, после клонирования устройства в src/device_projection_clock
 pio run -e esp32_projection_clock
 ```
 

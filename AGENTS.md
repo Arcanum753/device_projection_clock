@@ -118,4 +118,4 @@
 `device_projection_clock.ini`, `device_projection_clock_version.h` (генерируется сборкой).
 
 > Если устройство читается вне дерева ядра (standalone), корневые документы доступны в
-> репозитории ядра avr-fota.
+> репозитории ядра EspModular-Core.
