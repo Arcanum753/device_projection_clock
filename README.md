@@ -3,7 +3,7 @@
 Проекционные часы `ЧЧ:ММ:СС` на 6 разрядах × 10 адресных RGB-светодиодов (всего 60 LED) для ESP32.
 / 6-digit projection clock (HH:MM:SS) with 60 addressable RGB LEDs on ESP32.
 
-Устройство для ядра [avr-fota](https://github.com/Arcanum753/avr-fota), env `esp32_projection_clock`.
+Устройство для ядра [EspModular-Core](https://github.com/Arcanum753/EspModular-Core), env `esp32_projection_clock`.
 
 ## Аппаратная карта
 
